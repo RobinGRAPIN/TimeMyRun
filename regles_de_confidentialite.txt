@@ -1,0 +1,21 @@
+**Politique de confidentialité**
+
+Cette application ne collecte ni ne stocke directement de données personnelles.
+
+Cependant, elle utilise des services tiers pour afficher des publicités. Ces services peuvent collecter certaines informations automatiquement, telles que :
+
+* Identifiants d’appareil
+* Données d’utilisation
+* Informations approximatives de localisation
+
+Ces données sont utilisées dans le but d’afficher des publicités pertinentes.
+
+Les services publicitaires utilisés peuvent inclure Google AdMob. Vous pouvez consulter leur politique de confidentialité ici :
+https://policies.google.com/privacy
+
+L’utilisateur peut limiter la personnalisation des annonces via les paramètres de son appareil.
+
+Nous ne contrôlons pas les données collectées par ces services tiers.
+
+Cette politique de confidentialité peut être mise à jour à tout moment.
+
